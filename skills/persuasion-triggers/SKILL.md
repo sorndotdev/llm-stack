@@ -128,11 +128,12 @@ description: "Use this when writing anything meant to persuade, sell, or move so
 ### Origin Story (yours and borrowed)
 **Concept**: a polished struggle-to-success story is the fastest relatability shortcut; a similar journey fires the same emotional circuits as entertainment. Everyone had a grandmother who endured hard times, so borrowed stories work too.
 **Apply**:
-- Build three versions: one sentence, one minute, one hour. Lead with the broke/struggle; by age 10 everyone has suffered, so struggle is universal common ground.
+- Build three versions: one sentence, one minute, one hour — each belongs to a different slot: the one-sentence for bios, taglines, and social profiles; the one-minute for call intros and short videos; the one-hour for keynotes and podcasts. Lead with the broke/struggle; by age 10 everyone has suffered, so struggle is universal common ground.
 - Lock real details to make it believable; rehearse it.
 - Keep two or three client origin stories tagged by industry and deploy the matching one. A client once shared a Vegas apartment eating canned beans for a year; prospects instantly say "I know that feeling".
 - Check: can the prospect retell your rep's origin story? If not, too little relating happened.
 - Story supports, never leads. Cold traffic responds to a direct benefit before the founder's story: "what hooks people better than the story, a specific direct huge benefit to them... I like to get to the point right away." Story-led openings "take a certain level of mastery" and are "easier to also mess up." The story can still frame the offer when the adversity names what the buyer is buying ("how I started very small with no money and grew it to a seven-figure business").
+- A founder note on a page is a proof block, not a compressed line: its length is set by what the block must establish, not by the shortest available version. Struggle → turning point → "that's why I built this" is the shape, not a length limit. "Story supports, never leads" governs the opening position (story after the hook), never the story's length once it appears.
 - Cadence: roughly one life/origin post per five or six craft posts — origin punctuates the craft feed, it never is the feed.
 
 ### Discovery-Story Arc
@@ -591,7 +592,7 @@ description: "Use this when writing anything meant to persuade, sell, or move so
 - Reason attached to every ask ("because...").
 - Compress: measured headlines run 6–37 words (12–37 on the letters, 9–11 on modern heroes) and subheads 3–34. The spoken ≤15-word-headline / ~8-word-subhead rule is contradicted by the measured live pages — a podcast-guest page pairs a 12-word headline with a ~25-word subhead. Treat ~10–12 words as a good headline floor, not a cap. No big words, no self-praising adverbs ("ultimate/best/most/amazing"), never repeat a phrase.
 - One-image lines run ~7–8 words; the grandma test — "my grandma got it" — is the clarity bar.
-- Perception ADD: "most people will stop reading" — every extra word is a tax.
+- Perception ADD: "most people will stop reading" — for headlines and first lines, every extra word is a tax. The argument itself runs as long as it must (see the length rule in the Landing Pages playbook).
 
 ### Ads (Video)
 - Demo or prop in the first seconds, before any pitch; visual beats words.
@@ -611,6 +612,7 @@ description: "Use this when writing anything meant to persuade, sell, or move so
 ### Landing Pages
 - Same promise and wording as the ad that sent the visitor (congruence).
 - Reason stack: 20-100+ reasons from all angles, ordered by priority.
+- Length follows the promise, not a template: abstract or novel offers must be taught and therefore run long — "it needs to be as long as it needs to be" (the measured sales letters run 794–4,325 words and 36–129 paragraphs; a 27-page scrolling page produced six figures) — while pre-understood products run short. The grandma test is the length signal: "if you try to tell your grandma that, she's not going to understand, so you're going to need a longer video sales letter." Compression rules apply to headlines and first lines only, never to the argument or any body block (origin notes, benefit stacks, FAQs); and under a video, go long or go minimal — never a short block.
 - Believability built in: modest, specific figures; the path framed as small and doable.
 - Testimonials as reinforcement after reward, authority, and reasons; usage numbers in the hero.
 - VIP tier always visible; upsell framed as a natural pairing.

@@ -75,12 +75,7 @@ install_into() {
   done
 
   for agent in "$REPO"/agents/*.md; do
-    # Claude Code reads main-session instructions from CLAUDE.md.
-    if [ "$(basename "$agent")" = global.md ]; then
-      link "$agent" "$CLAUDE_DIR/CLAUDE.md"
-    else
-      link "$agent" "$CLAUDE_DIR/agents/$(basename "$agent")"
-    fi
+    link "$agent" "$CLAUDE_DIR/agents/$(basename "$agent")"
   done
 
   merge_settings "$CLAUDE_DIR"
