@@ -24,6 +24,7 @@ model: sonnet
 ## Congruency
 
 * Elements that do the same job look and behave the same everywhere: the same dimensions, states, interactions, placement, and formatting.
+* Incongruence is a defect. If one place gives a meaning a special treatment, every place with that meaning gets the same treatment, or none does. A convention applied only partly is worse than no convention. Before shipping, find every other occurrence of the meaning and check that they match.
 * Use one type scale, one spacing scale, and fixed row and control heights. Nothing is off-scale.
 * Use one formatter per value kind (date, money, percent, ratio, count), shared by the screen and the export.
 * Each recurring control (actions, export, info, pagination, hover cards, badges) has exactly one placement and one look.
