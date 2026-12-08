@@ -13,7 +13,7 @@ The properties spell CODE+I.
 
 - **Composability:** parts combine to create new capabilities.
 - **Orthogonality:** a change in one area has no unexpected effects in another.
-- **Discoverability:** users find and understand capabilities naturally.
+- **Discoverability:** users find and understand capabilities naturally, by building on what they already know.
 - **Extensibility:** the system grows without breaking its foundation.
 - **Interoperability:** elements operate WITH each other through declared contracts — a click navigates with context, a metric links to its source, an event reaches its subscribers — so nothing stands alone; the app reads as one system, not adjacent widgets.
 
@@ -41,16 +41,18 @@ Properties describe what a durable system looks like. Mechanisms describe how th
 - **Dimensional coherence:** do equivalent elements share identical dimensions (every row one height, equivalent columns one width), and do non-equivalent elements draw from ONE scale system (one type scale, one spacing scale, fixed height steps) so the whole reads as a single visual system? Nothing off-scale.
 - **State ownership:** does each component define ALL its states internally — loading, empty, hover, focus, disabled — so consumers never build parallel markup for a state? A component changed in one state cannot drift from its others, because the states live inside it.
 - **Hierarchy of attention:** does every view bring forward what matters and move what is secondary to the background? Primary content sits forward (size, position, contrast); secondary content — provenance, legal, meta — is layered back (small, muted, collapsed, linked). Nothing secondary competes with the primary center.
+- **Familiarity:** can users predict what an element does before using it, from the conventions of their platform, domain and the products they already use? Example: underlined text navigates, Esc closes a dialog, Cmd/Ctrl+Z undoes. Name the convention each interaction follows. Depart from it only with evidence that users do better.
 
 | Property | Enabling mechanisms |
 | --- | --- |
 | Composability | closure, primitives, uniform representation, polymorphism |
 | Orthogonality | pure methods, encapsulation, polymorphism |
-| Discoverability | direct manipulation, primitives, dimensional coherence, state ownership, hierarchy of attention |
+| Discoverability | direct manipulation, primitives, dimensional coherence, state ownership, hierarchy of attention, familiarity |
 | Extensibility | extension points, polymorphism |
 | Interoperability | contracts, uniform representation, extension points |
 
 - **Congruency:** do elements that do the same job look and behave the same everywhere, with the same dimensions, states, interactions and formatting? Congruency is what uniform representation and dimensional coherence look like to the user. Two variants of one job is a defect, not a style choice.
+  If our app does something differently from what users know elsewhere, switch to the common way. Change it everywhere in the app, not only in the new feature.
 
 ## Enforcement
 
